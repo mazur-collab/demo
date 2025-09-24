@@ -19,7 +19,7 @@ public class ProductController {
 
     public ProductController() {
         // Початкові дані для демонстрації
-        products.put(counter.incrementAndGet(), new Product(1L, "Laptop", 1200.50));
+        products.put(counter.incrementAndGet(), new Product(1L, "Laptop X", 1200.50));
         products.put(counter.incrementAndGet(), new Product(2L, "Smartphone", 800.00));
     }
 
